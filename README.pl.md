@@ -8,9 +8,9 @@ To repozytorium udostępnia integrację Home Assistant, która pobiera czasy odj
 
 ## Instalacja
 
-Integrację można zainstalować jako [repozytorium domyślne w HACS](https://hacs.xyz/):
+Użyj [linku instalacyjnego](https://my.home-assistant.io/redirect/hacs_repository/?owner=404GamerNotFound&repository=ha-public-transport-vbb&category=integration), aby dodać repozytorium niestandardowe w Marketplace lub HACS:
 
-1. Otwórz **HACS → Integrations** i wyszukaj **VBB Public Transport**.
+1. Otwórz **Marketplace** (Home Assistant 2026.11+) lub **HACS** i wybierz **VBB Public Transport**.
 2. Zainstaluj integrację i uruchom ponownie Home Assistant.
 
 Alternatywnie skopiuj folder `custom_components/vbb` do swojego katalogu `custom_components`.
@@ -32,7 +32,7 @@ Dla każdej linii i kierunku na przystanku tworzony jest osobny sensor (np. `S7 
 
 ## Uwagi
 
-Integracja korzysta z publicznego API `https://v6.vbb.transport.rest/`. Wymagane jest aktywne połączenie z Internetem. Usługa obejmuje wyłącznie przystanki w Niemczech (obszar VBB). Wymagany jest Home Assistant 2023.12 lub nowszy.
+Integracja korzysta z publicznego API `https://v6.vbb.transport.rest/`. Wymagane jest aktywne połączenie z Internetem. Usługa obejmuje wyłącznie przystanki w Niemczech (obszar VBB). Wymagany jest Home Assistant 2024.12 lub nowszy.
 
 Domyślnie pobierane są odjazdy na 120 minut do przodu i maksymalnie 100 wyników. Wartości te można dostosować w konfiguracji.
 

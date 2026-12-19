@@ -8,9 +8,9 @@ This repository provides a Home Assistant integration that fetches departure tim
 
 ## Installation
 
-The integration is available as a [default repository in HACS](https://hacs.xyz/):
+Use the [installation link](https://my.home-assistant.io/redirect/hacs_repository/?owner=404GamerNotFound&repository=ha-public-transport-vbb&category=integration) to add the custom integration repository to Marketplace or HACS:
 
-1. Open **HACS → Integrations** and search for **VBB Public Transport**.
+1. Open **Marketplace** (Home Assistant 2026.11+) or **HACS** and select **VBB Public Transport**.
 2. Install the integration and restart Home Assistant afterwards.
 
 Alternatively, copy the `custom_components/vbb` folder into your `custom_components` directory.
@@ -32,7 +32,7 @@ For each line and direction at the stop a separate sensor is created (e.g. `S7 S
 
 ## Notes
 
-The integration uses the public API at `https://v6.vbb.transport.rest/`. An active internet connection is required. Service coverage is limited to stops located in Germany (VBB service area). Home Assistant 2023.12 or newer is required.
+The integration uses the public API at `https://v6.vbb.transport.rest/`. An active internet connection is required. Service coverage is limited to stops located in Germany (VBB service area). Home Assistant 2024.12 or newer is required.
 
 By default departures for 120 minutes ahead and up to 100 results are queried. These values can be adjusted in the configuration.
 

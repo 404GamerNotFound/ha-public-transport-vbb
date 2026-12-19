@@ -1,6 +1,9 @@
 {
   "domain": "vbb",
   "name": "VBB Public Transport",
+  "categories": [
+    "vehicles_transport.public_transport"
+  ],
   "codeowners": [
     "@404GamerNotFound"
   ],
@@ -10,5 +13,5 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/404GamerNotFound/ha-public-transport-vbb/issues",
   "requirements": [],
-  "version": "0.8.0"
+  "version": "1.0.3"
 }

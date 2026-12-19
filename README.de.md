@@ -8,9 +8,9 @@ Dieses Repository stellt eine Home-Assistant Integration bereit, um Abfahrtszeit
 
 ## Installation
 
-Die Integration steht als [Standard-Repository in HACS](https://hacs.xyz/) zur Verfügung und kann direkt installiert werden:
+Öffne den [Installationslink](https://my.home-assistant.io/redirect/hacs_repository/?owner=404GamerNotFound&repository=ha-public-transport-vbb&category=integration) und füge das Repository als benutzerdefinierte Integration im Marketplace bzw. HACS hinzu:
 
-1. Öffne **HACS → Integrationen** und suche nach **VBB Public Transport**.
+1. Öffne **Marketplace** (ab Home Assistant 2026.11) oder **HACS** und wähle **VBB Public Transport**.
 2. Installiere die Integration und starte anschließend Home Assistant neu.
 
 Alternativ kann der Ordner `custom_components/vbb` manuell in das `custom_components`-Verzeichnis kopiert werden.
@@ -32,7 +32,7 @@ Für jede Linie und Zielrichtung an der Haltestelle wird ein eigener Sensor ange
 
 ## Hinweise
 
-Die Integration verwendet die öffentliche API unter `https://v6.vbb.transport.rest/`. Eine funktionierende Internetverbindung ist erforderlich. Der Dienst deckt ausschließlich Haltestellen in Deutschland (VBB-Gebiet) ab. Home Assistant 2023.12 oder neuer wird benötigt.
+Die Integration verwendet die öffentliche API unter `https://v6.vbb.transport.rest/`. Eine funktionierende Internetverbindung ist erforderlich. Der Dienst deckt ausschließlich Haltestellen in Deutschland (VBB-Gebiet) ab. Home Assistant 2024.12 oder neuer wird benötigt.
 
 Standardmäßig werden Abfahrten für 120 Minuten im Voraus und maximal 100 Ergebnisse abgefragt. Diese Werte lassen sich in der Konfiguration anpassen.
 

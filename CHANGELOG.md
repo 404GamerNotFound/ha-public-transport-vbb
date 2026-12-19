@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+- Add local integration icons and public transport category for Marketplace/HACS validation.
+- Align the manifest version with the GitHub release version.
+- Document installation via Marketplace and HACS custom repositories.
+
 ## 0.8.0
 
 ### Performance

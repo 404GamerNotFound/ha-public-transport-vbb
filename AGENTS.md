@@ -6,8 +6,7 @@ Leitfaden für KI-Agenten und Mitwirkende. Vor Änderungen zuerst diese Datei le
 
 Custom Integration für Home Assistant (`custom_components/vbb`, Domain `vbb`), die
 Abfahrten im Verkehrsverbund Berlin-Brandenburg über die öffentliche API
-`https://v6.vbb.transport.rest` (Fallback `v5`) anzeigt. Vertrieb über HACS
-(Default-Repository). Autor/Codeowner: `404GamerNotFound` (Tony Brüser).
+`https://v6.vbb.transport.rest` (Fallback `v5`) anzeigt. Vertrieb über Marketplace/HACS (Custom Repository; Katalogaufnahme ausstehend). Autor/Codeowner: `404GamerNotFound` (Tony Brüser).
 
 - Mindestversion Home Assistant: **2024.12** (`hacs.json`, README)
 - Python: wie Home Assistant (3.12+; `type`-Aliase werden genutzt)
@@ -55,7 +54,7 @@ pytest -q
 Tests liegen in `tests/` und mocken `custom_components.vbb.coordinator.async_request_json`.
 Sie prüfen u. a.: genau ein API-Aufruf für alle Sensoren, unveränderte `unique_id`s,
 Rollover ohne API-Aufruf, Setup-Retry bei API-Ausfall, Options-Flow.
-CI (`.github/workflows/validation.yml`): hassfest, HACS-Validierung, pytest.
+CI (`.github/workflows/validation.yml`): hassfest, HACS-Validierung.
 
 ## Release
 

@@ -11,9 +11,13 @@ Home Assistant integration for public transport departures in Berlin-Brandenburg
 
 The integration provides data for stops served by the Verkehrsverbund Berlin-Brandenburg and is therefore only relevant for installations located in Germany.
 
-## Installation via HACS
+<!-- ha-marketplace:exclude-start -->
+## Installation via Marketplace / HACS
 
-This repository is available as a [default repository in HACS](https://hacs.xyz/). Install it by navigating to **HACS → Integrations**, searching for **VBB Public Transport** and completing the installation flow. Afterwards restart Home Assistant so the integration becomes available under **Settings → Devices & Services → Add Integration**.
+[![Open in Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=404GamerNotFound&repository=ha-public-transport-vbb&category=integration)
+
+Open the link to add this repository to the Marketplace (Home Assistant 2026.11 or newer) or HACS (older versions). Alternatively, add `404GamerNotFound/ha-public-transport-vbb` as a custom repository of type Integration. Install **VBB Public Transport**, restart Home Assistant, then go to **Settings → Devices & Services → Add Integration**.
+<!-- ha-marketplace:exclude-end -->
 
 The integration requires Home Assistant 2024.12 or newer.
 

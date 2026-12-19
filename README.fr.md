@@ -8,9 +8,9 @@ Ce dépôt fournit une intégration Home Assistant permettant d'obtenir les hora
 
 ## Installation
 
-L'intégration est disponible en tant que [dépôt par défaut dans HACS](https://hacs.xyz/) :
+Utilisez le [lien d’installation](https://my.home-assistant.io/redirect/hacs_repository/?owner=404GamerNotFound&repository=ha-public-transport-vbb&category=integration) pour ajouter le dépôt personnalisé dans Marketplace ou HACS :
 
-1. Ouvrez **HACS → Intégrations** et recherchez **VBB Public Transport**.
+1. Ouvrez **Marketplace** (Home Assistant 2026.11+) ou **HACS** et sélectionnez **VBB Public Transport**.
 2. Installez l'intégration puis redémarrez Home Assistant.
 
 Sinon, copiez le dossier `custom_components/vbb` dans votre répertoire `custom_components`.
@@ -32,7 +32,7 @@ Pour chaque ligne et direction à l'arrêt un capteur séparé est créé (par e
 
 ## Remarques
 
-L'intégration utilise l'API publique `https://v6.vbb.transport.rest/`. Une connexion Internet active est nécessaire. La couverture du service est limitée aux arrêts situés en Allemagne (zone VBB). Home Assistant 2023.12 ou version ultérieure est requis.
+L'intégration utilise l'API publique `https://v6.vbb.transport.rest/`. Une connexion Internet active est nécessaire. La couverture du service est limitée aux arrêts situés en Allemagne (zone VBB). Home Assistant 2024.12 ou version ultérieure est requis.
 
 Par défaut les départs des 120 prochaines minutes et jusqu'à 100 résultats sont interrogés. Ces valeurs peuvent être ajustées dans la configuration.
 
